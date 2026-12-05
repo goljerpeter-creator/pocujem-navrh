@@ -11,10 +11,12 @@ body.type-detail:has(#hb-book) .benefitBanner.position--benefitProduct { display
 
 /* 2. Horný blok produktu v identite knihy (písmo hb-display definuje book.css) */
 body.type-detail:has(#hb-book) .p-detail-inner-header h1 {
-  font-family: "hb-display", "Arial Narrow", sans-serif; font-weight: 800; text-transform: uppercase;
+  /* OPAL nastavuje písmo nadpisov s !important; bez neho sa písmo knihy neuplatní */
+  font-family: "hb-display", "Arial Narrow", sans-serif !important; font-weight: 800; text-transform: uppercase;
   letter-spacing: 0.005em; line-height: 1.05; color: #2B2230;
 }
-body.type-detail:has(#hb-book) .p-detail .price-final { color: #4E2F7A; }
+body.type-detail:has(#hb-book) .p-detail .price-final,
+body.type-detail:has(#hb-book) .p-detail .price-final .price-final-holder { color: #4E2F7A; }
 body.type-detail:has(#hb-book) .p-detail .add-to-cart-button {
   background-color: #4E2F7A; border-color: #4E2F7A; color: #FFFFFF;
 }
